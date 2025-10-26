@@ -1,0 +1,129 @@
+body {
+    margin-left: 100px;
+    margin-right: 100px;
+    background-color: #e9ecef;
+}
+main {
+    background-color: #ffffff;
+    font-family: "Gill Sans", "Verdana", "Trebuchet MS"x;
+    padding: 20px;
+    font-size: 17px;
+}
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 0 0 0;
+    text-align: center;
+    font-family: "Arial", sans-serif;
+}
+nav {
+    margin: 0;
+    padding: 10px;
+    background-color: #4CAF50;
+    border-top: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+}
+nav a {
+    text-decoration: none;
+    text-align: center;
+    font-family: "Tahoma", sans-serif;
+    font-weight: bold;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+a {
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Link States what it will look like before anything */
+a:link {
+    color: #ffffff;
+}
+/* Link States what it will look like after it has been visited */
+a:visited {
+    color: #043915;
+}
+/* Link States what it will look like when you hover over it */
+a:hover {
+    opacity: 0.6;
+}
+/* Link States what it will look like when you click on it */
+a:active {
+    color: #000000;
+}
+section {
+    overflow: auto;
+}
+img {
+    width: 300px;
+    height: 200px;
+    transition-property: width;
+    transition-duration: 3s;
+}
+/* When you hover over the image, it will increase in size */
+img:hover {
+    width: 500px;
+}
+#paris {
+    float: right;
+    padding: 20px;
+}
+#paris img {
+    float: left;
+    margin-right: 20px; 
+    margin-bottom: 10px;
+}
+#kyoto {
+    clear: right;
+    width: 45%; 
+    padding: 20px;
+}
+#kyoto img {
+    float: left;
+    margin-bottom: 10px;
+}
+#batanes {
+    float: right;
+    padding: 20px;
+}
+#batanes img {
+    float: left;
+    margin-right: 20px; 
+    margin-bottom: 10px;
+}
+main::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+/* When the section is targeted, it will change background color */
+#paris:target, #batanes:target, #kyoto:target {
+    background-color: #D1E8E4;
+    border-radius: 10px;
+}
+/* First paragraph of each section will have a different style */
+#paris p:first-of-type, #batanes p:first-of-type, #kyoto p:first-of-type {
+    background-color: #ffff06;
+    padding: 2px 5px;        
+    font-weight: bold;        
+    border-radius: 10px;
+    display: inline-block;
+}
+footer {
+    clear: both;
+    background-color: #4CAF50;
+    font-family: "Gill Sans", "Verdana", "Trebuchet MS"x;
+    padding: 20px;
+    font-size: 17px;
+    text-align: center;
+    border-top: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    color: white;
+}
+
